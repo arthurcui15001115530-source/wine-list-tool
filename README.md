@@ -20,7 +20,7 @@ with cost-multiplier pricing. Built by a sommelier, for sommeliers.
 
 ```bash
 pip install -r requirements.txt
-python -m wine_list_tool.cli examples/inventory.xlsx --multiplier 2.5
+python cli.py your-inventory.xlsx --multiplier 2.5
 ```
 
 This writes `wine-list.pdf` and `wine-list.xlsx`.
@@ -30,8 +30,6 @@ This writes `wine-list.pdf` and `wine-list.xlsx`.
 | name | category | vintage | region | cost | stock |
 |------|----------|---------|--------|------|-------|
 | Example Bordeaux Rouge | Red | 2019 | Bordeaux, France | 180 | 12 |
-
-See `examples/inventory.xlsx` (fictional sample data).
 
 ## Roadmap
 
